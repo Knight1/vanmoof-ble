@@ -7,4 +7,4 @@ bleak>=3.1.0
 cbor2>=6.3.0
 
 # Cryptography for Ed25519 signing
-cryptography>=50.0.2
+cryptography>=51.0.1
